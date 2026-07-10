@@ -1,5 +1,3 @@
-# dreambooth-dog
-
 # DreamBooth Dog
 
 This repository provides a GitHub landing page for my DreamBooth fine-tuned text-to-image model hosted on Hugging Face.
